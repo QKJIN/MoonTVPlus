@@ -1,0 +1,493 @@
+{\rtf1\ansi\ansicpg936\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fmodern\fcharset0 Courier;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs26 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \{\
+    "cache_time": 9200,\
+    "api_site": \{\
+        "api_1": \{\
+            "name": "TV-1080\uc0\u36164 \u28304 ",\
+            "api": "https://api.1080zyku.com/inc/api_mac10.php",\
+            "detail": "https://api.1080zyku.com"\
+        \},\
+        "api_2": \{\
+            "name": "AV-155\uc0\u36164 \u28304 ",\
+            "api": "https://155api.com/api.php/provide/vod",\
+            "detail": "https://155api.com"\
+        \},\
+        "api_3": \{\
+            "name": "TV-360\uc0\u36164 \u28304 ",\
+            "api": "https://360zy.com/api.php/provide/vod",\
+            "detail": "https://360zy.com"\
+        \},\
+        "api_4": \{\
+            "name": "TV-CK\uc0\u36164 \u28304 ",\
+            "api": "https://ckzy.me/api.php/provide/vod",\
+            "detail": "https://ckzy.me"\
+        \},\
+        "api_5": \{\
+            "name": "TV-U\uc0\u37239 \u36164 \u28304 ",\
+            "api": "https://api.ukuapi.com/api.php/provide/vod",\
+            "detail": "https://api.ukuapi.com"\
+        \},\
+        "api_6": \{\
+            "name": "TV-U\uc0\u37239 \u36164 \u28304 ",\
+            "api": "https://api.ukuapi88.com/api.php/provide/vod",\
+            "detail": "https://api.ukuapi88.com"\
+        \},\
+        "api_7": \{\
+            "name": "TV-ikun\uc0\u36164 \u28304 ",\
+            "api": "https://ikunzyapi.com/api.php/provide/vod",\
+            "detail": "https://ikunzyapi.com"\
+        \},\
+        "api_8": \{\
+            "name": "TV-wujinapi\uc0\u26080 \u23613 ",\
+            "api": "https://api.wujinapi.cc/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_9": \{\
+            "name": "TV-\uc0\u20011 \u20011 \u28857 \u25773 ",\
+            "api": "https://cj.yayazy.net/api.php/provide/vod",\
+            "detail": "https://cj.yayazy.net"\
+        \},\
+        "api_10": \{\
+            "name": "TV-\uc0\u20809 \u36895 \u36164 \u28304 ",\
+            "api": "https://api.guangsuapi.com/api.php/provide/vod",\
+            "detail": "https://api.guangsuapi.com"\
+        \},\
+        "api_11": \{\
+            "name": "TV-\uc0\u21351 \u40857 \u28857 \u25773 ",\
+            "api": "https://collect.wolongzyw.com/api.php/provide/vod",\
+            "detail": "https://collect.wolongzyw.com"\
+        \},\
+        "api_12": \{\
+            "name": "TV-\uc0\u21351 \u40857 \u36164 \u28304 ",\
+            "api": "https://collect.wolongzy.cc/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_13": \{\
+            "name": "TV-\uc0\u21351 \u40857 \u36164 \u28304 ",\
+            "api": "https://wolongzyw.com/api.php/provide/vod",\
+            "detail": "https://wolongzyw.com"\
+        \},\
+        "api_14": \{\
+            "name": "TV-\uc0\u22825 \u28079 \u36164 \u28304 ",\
+            "api": "https://tyyszy.com/api.php/provide/vod",\
+            "detail": "https://tyyszy.com"\
+        \},\
+        "api_15": \{\
+            "name": "TV-\uc0\u22914 \u24847 \u36164 \u28304 ",\
+            "api": "https://cj.rycjapi.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_16": \{\
+            "name": "TV-\uc0\u23567 \u29483 \u21674 \u36164 \u28304 ",\
+            "api": "https://zy.xmm.hk/api.php/provide/vod",\
+            "detail": "https://zy.xmm.hk"\
+        \},\
+        "api_17": \{\
+            "name": "TV-\uc0\u26032 \u28010 \u28857 \u25773 ",\
+            "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",\
+            "detail": "https://api.xinlangapi.com"\
+        \},\
+        "api_18": \{\
+            "name": "TV-\uc0\u26080 \u23613 \u36164 \u28304 ",\
+            "api": "https://api.wujinapi.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_19": \{\
+            "name": "TV-\uc0\u26080 \u23613 \u36164 \u28304 ",\
+            "api": "https://api.wujinapi.me/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_20": \{\
+            "name": "TV-\uc0\u26080 \u23613 \u36164 \u28304 ",\
+            "api": "https://api.wujinapi.net/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_21": \{\
+            "name": "TV-\uc0\u26106 \u26106 \u30701 \u21095 ",\
+            "api": "https://wwzy.tv/api.php/provide/vod",\
+            "detail": "https://wwzy.tv"\
+        \},\
+        "api_22": \{\
+            "name": "TV-\uc0\u26106 \u26106 \u36164 \u28304 ",\
+            "api": "https://api.wwzy.tv/api.php/provide/vod",\
+            "detail": "https://api.wwzy.tv"\
+        \},\
+        "api_23": \{\
+            "name": "TV-\uc0\u26292 \u39118 \u36164 \u28304 ",\
+            "api": "https://bfzyapi.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_24": \{\
+            "name": "TV-\uc0\u26368 \u22823 \u28857 \u25773 ",\
+            "api": "http://zuidazy.me/api.php/provide/vod",\
+            "detail": "http://zuidazy.me"\
+        \},\
+        "api_25": \{\
+            "name": "TV-\uc0\u26368 \u22823 \u36164 \u28304 ",\
+            "api": "https://api.zuidapi.com/api.php/provide/vod",\
+            "detail": "https://api.zuidapi.com"\
+        \},\
+        "api_26": \{\
+            "name": "TV-\uc0\u27185 \u33457 \u36164 \u28304 ",\
+            "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_27": \{\
+            "name": "TV-\uc0\u27493 \u27493 \u39640 \u36164 \u28304 ",\
+            "api": "https://api.yparse.com/api/json",\
+            "detail": ""\
+        \},\
+        "api_28": \{\
+            "name": "TV-\uc0\u29275 \u29275 \u28857 \u25773 ",\
+            "api": "https://api.niuniuzy.me/api.php/provide/vod",\
+            "detail": "https://api.niuniuzy.me"\
+        \},\
+        "api_29": \{\
+            "name": "TV-\uc0\u30005 \u24433 \u22825 \u22530 \u36164 \u28304 ",\
+            "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",\
+            "detail": "http://caiji.dyttzyapi.com"\
+        \},\
+        "api_30": \{\
+            "name": "AV-\uc0\u30334 \u19975 \u36164 \u28304 ",\
+            "api": "https://api.bwzyz.com/api.php/provide/vod",\
+            "detail": "https://api.bwzyz.com"\
+        \},\
+        "api_31": \{\
+            "name": "TV-\uc0\u30334 \u24230 \u20113 \u36164 \u28304 ",\
+            "api": "https://api.apibdzy.com/api.php/provide/vod",\
+            "detail": "https://api.apibdzy.com"\
+        \},\
+        "api_32": \{\
+            "name": "TV-\uc0\u31070 \u39532 \u20113 ",\
+            "api": "https://api.1080zyku.com/inc/apijson.php/",\
+            "detail": "https://api.1080zyku.com"\
+        \},\
+        "api_33": \{\
+            "name": "TV-\uc0\u32034 \u23612 \u36164 \u28304 ",\
+            "api": "https://suoniapi.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_34": \{\
+            "name": "TV-\uc0\u32418 \u29275 \u36164 \u28304 ",\
+            "api": "https://www.hongniuzy2.com/api.php/provide/vod",\
+            "detail": "https://www.hongniuzy2.com"\
+        \},\
+        "api_35": \{\
+            "name": "TV-\uc0\u33541 \u21488 \u36164 \u28304 ",\
+            "api": "https://caiji.maotaizy.cc/api.php/provide/vod",\
+            "detail": "https://caiji.maotaizy.cc"\
+        \},\
+        "api_36": \{\
+            "name": "TV-\uc0\u34382 \u29273 \u36164 \u28304 ",\
+            "api": "https://www.huyaapi.com/api.php/provide/vod",\
+            "detail": "https://www.huyaapi.com"\
+        \},\
+        "api_37": \{\
+            "name": "TV-\uc0\u35910 \u29923 \u36164 \u28304 ",\
+            "api": "https://caiji.dbzy.tv/api.php/provide/vod",\
+            "detail": "https://caiji.dbzy.tv"\
+        \},\
+        "api_38": \{\
+            "name": "TV-\uc0\u35910 \u29923 \u36164 \u28304 ",\
+            "api": "https://dbzy.tv/api.php/provide/vod",\
+            "detail": "https://dbzy.tv"\
+        \},\
+        "api_39": \{\
+            "name": "TV-\uc0\u35946 \u21326 \u36164 \u28304 ",\
+            "api": "https://hhzyapi.com/api.php/provide/vod",\
+            "detail": "https://hhzyapi.com"\
+        \},\
+        "api_40": \{\
+            "name": "TV-\uc0\u36895 \u21338 \u36164 \u28304 ",\
+            "api": "https://subocaiji.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_41": \{\
+            "name": "TV-\uc0\u37327 \u23376 \u36164 \u28304 ",\
+            "api": "https://cj.lziapi.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_42": \{\
+            "name": "TV-\uc0\u37329 \u40560 \u28857 \u25773 ",\
+            "api": "https://jinyingzy.com/api.php/provide/vod",\
+            "detail": "https://jinyingzy.com"\
+        \},\
+        "api_43": \{\
+            "name": "TV-\uc0\u37329 \u40560 \u36164 \u28304 ",\
+            "api": "https://jyzyapi.com/api.php/provide/vod",\
+            "detail": "https://jyzyapi.com"\
+        \},\
+        "api_44": \{\
+            "name": "TV-\uc0\u38275 \u38651 \u36164 \u28304 ",\
+            "api": "https://sdzyapi.com/api.php/provide/vod",\
+            "detail": "https://sdzyapi.com"\
+        \},\
+        "api_45": \{\
+            "name": "TV-\uc0\u38750 \u20961 \u36164 \u28304 ",\
+            "api": "https://cj.ffzyapi.com/api.php/provide/vod",\
+            "detail": "https://cj.ffzyapi.com"\
+        \},\
+        "api_46": \{\
+            "name": "TV-\uc0\u39128 \u38646 \u36164 \u28304 ",\
+            "api": "https://p2100.net/api.php/provide/vod",\
+            "detail": "https://p2100.net"\
+        \},\
+        "api_47": \{\
+            "name": "TV-\uc0\u39764 \u29226 \u36164 \u28304 ",\
+            "api": "https://mozhuazy.com/api.php/provide/vod",\
+            "detail": "https://mozhuazy.com"\
+        \},\
+        "api_48": \{\
+            "name": "TV-\uc0\u39764 \u37117 \u21160 \u28459 ",\
+            "api": "https://caiji.moduapi.cc/api.php/provide/vod",\
+            "detail": "https://caiji.moduapi.cc"\
+        \},\
+        "api_49": \{\
+            "name": "TV-\uc0\u39764 \u37117 \u36164 \u28304 ",\
+            "api": "https://www.mdzyapi.com/api.php/provide/vod",\
+            "detail": "https://www.mdzyapi.com"\
+        \},\
+        "api_50": \{\
+            "name": "TV-\uc0\u40657 \u26408 \u32819 ",\
+            "api": "https://json.heimuer.xyz/api.php/provide/vod",\
+            "detail": "https://json.heimuer.xyz"\
+        \},\
+        "api_51": \{\
+            "name": "TV-\uc0\u40657 \u26408 \u32819 \u28857 \u25773 ",\
+            "api": "https://json02.heimuer.xyz/api.php/provide/vod",\
+            "detail": "https://json02.heimuer.xyz"\
+        \},\
+        "api_52": \{\
+            "name": "AV-91\uc0\u40635 \u35910 ",\
+            "api": "https://91md.me/api.php/provide/vod",\
+            "detail": "https://91md.me"\
+        \},\
+        "api_53": \{\
+            "name": "AV-AIvin",\
+            "api": "http://lbapiby.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_54": \{\
+            "name": "AV-JKUN\uc0\u36164 \u28304 ",\
+            "api": "https://jkunzyapi.com/api.php/provide/vod",\
+            "detail": "https://jkunzyapi.com"\
+        \},\
+        "api_55": \{\
+            "name": "AV-souav\uc0\u36164 \u28304 ",\
+            "api": "https://api.souavzy.vip/api.php/provide/vod",\
+            "detail": "https://api.souavzy.vip"\
+        \},\
+        "api_56": \{\
+            "name": "AV-\uc0\u20048 \u25773 \u36164 \u28304 ",\
+            "api": "https://lbapi9.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_57": \{\
+            "name": "AV-\uc0\u22885 \u26031 \u21345 \u36164 \u28304 ",\
+            "api": "https://aosikazy.com/api.php/provide/vod",\
+            "detail": "https://aosikazy.com"\
+        \},\
+        "api_58": \{\
+            "name": "AV-\uc0\u22902 \u39321 \u39321 ",\
+            "api": "https://Naixxzy.com/api.php/provide/vod",\
+            "detail": "https://Naixxzy.com"\
+        \},\
+        "api_59": \{\
+            "name": "AV-\uc0\u26862 \u26519 \u36164 \u28304 ",\
+            "api": "https://slapibf.com/api.php/provide/vod",\
+            "detail": "https://slapibf.com"\
+        \},\
+        "api_60": \{\
+            "name": "AV-\uc0\u28139 \u27700 \u26426 \u36164 \u28304 ",\
+            "api": "https://www.xrbsp.com/api/json.php",\
+            "detail": "https://www.xrbsp.com"\
+        \},\
+        "api_61": \{\
+            "name": "AV-\uc0\u29577 \u20820 \u36164 \u28304 ",\
+            "api": "https://apiyutu.com/api.php/provide/vod",\
+            "detail": "https://apiyutu.com"\
+        \},\
+        "api_62": \{\
+            "name": "AV-\uc0\u30058 \u21495 \u36164 \u28304 ",\
+            "api": "http://fhapi9.com/api.php/provide/vod",\
+            "detail": ""\
+        \},\
+        "api_63": \{\
+            "name": "AV-\uc0\u30333 \u23254 \u36164 \u28304 ",\
+            "api": "https://www.kxgav.com/api/json.php",\
+            "detail": "https://www.kxgav.com"\
+        \},\
+        "api_64": \{\
+            "name": "AV-\uc0\u31934 \u21697 \u36164 \u28304 ",\
+            "api": "https://www.jingpinx.com/api.php/provide/vod",\
+            "detail": "https://www.jingpinx.com"\
+        \},\
+        "api_65": \{\
+            "name": "AV-\uc0\u32654 \u23569 \u22899 \u36164 \u28304 ",\
+            "api": "https://www.msnii.com/api/json.php",\
+            "detail": "https://www.msnii.com"\
+        \},\
+        "api_66": \{\
+            "name": "AV-\uc0\u32769 \u33394 \u36924 \u36164 \u28304 ",\
+            "api": "https://apilsbzy1.com/api.php/provide/vod",\
+            "detail": "https://apilsbzy1.com"\
+        \},\
+        "api_67": \{\
+            "name": "AV-\uc0\u33394 \u21335 \u22269 ",\
+            "api": "https://api.sexnguon.com/api.php/provide/vod",\
+            "detail": "https://api.sexnguon.com"\
+        \},\
+        "api_68": \{\
+            "name": "AV-\uc0\u33394 \u29483 \u36164 \u28304 ",\
+            "api": "https://api.maozyapi.com/inc/apijson_vod.php",\
+            "detail": "https://api.maozyapi.com"\
+        \},\
+        "api_69": \{\
+            "name": "AV-\uc0\u36771 \u26898 \u36164 \u28304 ",\
+            "api": "https://apilj.com/api.php/provide/vod",\
+            "detail": "https://apilj.com"\
+        \},\
+        "api_70": \{\
+            "name": "AV-\uc0\u39321 \u22902 \u20799 \u36164 \u28304 ",\
+            "api": "https://www.gdlsp.com/api/json.php",\
+            "detail": "https://www.gdlsp.com"\
+        \},\
+        "api_71": \{\
+            "name": "AV-\uc0\u40104 \u40060 \u36164 \u28304 ",\
+            "api": "https://shayuapi.com/api.php/provide/vod",\
+            "detail": "https://shayuapi.com"\
+        \},\
+        "api_72": \{\
+            "name": "AV-\uc0\u40644 AV\u36164 \u28304 ",\
+            "api": "https://www.pgxdy.com/api/json.php",\
+            "detail": "https://www.pgxdy.com"\
+        \},\
+        "ffzynew": \{\
+            "api": "https://api.ffzyapi.com/api.php/provide/vod",\
+            "name": "\uc0\u38750 \u20961 \u24433 \u35270 new",\
+            "detail": "http://ffzy5.tv"\
+        \},\
+        "jisu": \{\
+            "api": "https://jszyapi.com/api.php/provide/vod",\
+            "name": "\uc0\u26497 \u36895 \u36164 \u28304 ",\
+            "detail": "https://jszyapi.com"\
+        \},\
+        "mozhua": \{\
+            "api": "https://mozhuazy.com/api.php/provide/vod",\
+            "name": "\uc0\u39764 \u29226 \u36164 \u28304 "\
+        \},\
+        "mdzy": \{\
+            "api": "https://www.mdzyapi.com/api.php/provide/vod",\
+            "name": "\uc0\u39764 \u37117 \u36164 \u28304 "\
+        \},\
+        "kauiboziyuan": \{\
+            "api": "https://gayapi.com/api.php/provide/vod",\
+            "name": "\uc0\u24555 \u25773 \u36164 \u28304 \u32593 \u31449 "\
+        \},\
+        "xingbaziyuan": \{\
+            "api": "https://xingba111.com/api.php/provide/vod",\
+            "name": "\uc0\u26447 \u21543 \u36164 \u28304 "\
+        \},\
+        "liangziziyuan": \{\
+            "api": "https://cj.lziapi.com/api.php/provide/vod",\
+            "name": "\uc0\u37327 \u23376 \u36164 \u28304 "\
+        \},\
+        "senlinziyuan": \{\
+            "api": "https://slapibf.com/api.php/provide/vod",\
+            "name": "\uc0\u26862 \u26519 \u36164 \u28304 "\
+        \},\
+        "aiduanjucc": \{\
+            "api": "https://www.aiduanju.cc/",\
+            "name": "\uc0\u29233 \u30701 \u21095 .cc"\
+        \},\
+        "huaweiba": \{\
+            "api": "https://huawei8.live/api.php/provide/vod",\
+            "name": "\uc0\u21326 \u20026 \u21543 \u36164 \u28304 "\
+        \},\
+        "taopian": \{\
+            "api": "https://taopianapi.com/cjapi/sda/vod",\
+            "name": "\uc0\u28120 \u29255 \u36164 \u28304 "\
+        \},\
+        "hongniuziyuan": \{\
+            "api": "https://www.hongniuzy3.com/api.php/provide/vod",\
+            "name": "\uc0\u32418 \u29275 \u36164 \u28304 "\
+        \},\
+        "suonisandian": \{\
+            "api": "https://xsd.sdzyapi.com/api.php/provide/vod",\
+            "name": "\uc0\u32034 \u23612 -\u38378 \u30005 \u36164 \u28304 "\
+        \},\
+        "yayaziyuan": \{\
+            "api": "https://cj.yayazy.net/api.php/provide/vod",\
+            "name": "\uc0\u40493 \u40493 \u36164 \u28304 "\
+        \},\
+        "jinyingziyuan": \{\
+            "api": "https://jyzyapi.com/provide/vod",\
+            "name": "\uc0\u37329 \u40560 \u36164 \u28304 \u37319 \u38598 \u32593 "\
+        \},\
+        "fengchao": \{\
+            "api": "https://api.fczy888.me/api.php/provide/vod",\
+            "name": "\uc0\u34562 \u24034 \u29255 \u24211 "\
+        \},\
+        "jinmaziyuan2": \{\
+            "api": "https://api.jmzy.com/api.php/provide/vod",\
+            "name": "\uc0\u37329 \u39532 \u36164 \u28304 \u32593 "\
+        \},\
+        "dadiziy": \{\
+            "api": "https://dadiapi.com/api.php/provide/vod",\
+            "name": "\uc0\u22823 \u22320 \u36164 \u28304 \u32593 \u32476 "\
+        \},\
+        "huangseziy": \{\
+            "api": "https://hsckzy888.com/api.php/provide/vod",\
+            "name": "\uc0\u40644 \u33394 \u36164 \u28304 \u21834 \u21834 "\
+        \},\
+        "xiaojiziy": \{\
+            "api": "https://api.xiaojizy.live/provide/vod",\
+            "name": "\uc0\u23567 \u40481 \u36164 \u28304 "\
+        \},\
+        "kauicheziyuan": \{\
+            "api": "https://caiji.kuaichezy.org/api.php/provide",\
+            "name": "\uc0\u24555 \u36710 \u36164 \u28304 \u38463 "\
+        \},\
+        "xinlangaa": \{\
+            "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",\
+            "name": "\uc0\u26032 \u28010 \u36164 \u28304 \u38463 "\
+        \},\
+        "lajiaoziyu": \{\
+            "api": "https://apilj.com/api.php/provide",\
+            "name": "\uc0\u36771 \u26898 \u36164 \u28304 \u40644 \u40644 "\
+        \},\
+        "youzhidianying": \{\
+            "api": "https://api.yzzy-api.com/inc/ldg_api_all.php/provide/vod",\
+            "name": "\uc0\u20248 \u36136 \u36164 \u28304 \u24211 1080zyk6.com\u39640 \u28165 "\
+        \},\
+        "iqiyi": \{\
+            "api": "https://www.iqiyizyapi.com/api.php/provide/vod",\
+            "name": "iqiyi\uc0\u36164 \u28304 "\
+        \},\
+        "xibaocaiji": \{\
+            "api": "https://www.xxibaozyw.com/api.php/provide/vod",\
+            "name": "\uc0\u32454 \u32990 \u37319 \u38598 \u40644 \u33394 "\
+        \},\
+        "qiqiqiqi": \{\
+            "api": "https://www.qiqidys.com/api.php/provide/vod/",\
+            "name": "\uc0\u19971 \u19971 \u24433 \u35270 "\
+        \},\
+        "yingshigongchang": \{\
+            "api": "https://cj.lziapi.com/api.php/provide/vod/",\
+            "name": "\uc0\u24433 \u35270 \u24037 \u21378 "\
+        \},\
+        "fantuanyingshi": \{\
+            "api": "https://www.fantuan.tv/api.php/provide/vod/",\
+            "name": "\uc0\u39277 \u22242 \u24433 \u35270 "\
+        \}\
+    \}\
+\}\
+}
